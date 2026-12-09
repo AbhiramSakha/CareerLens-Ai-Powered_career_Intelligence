@@ -1,0 +1,4 @@
+project_id = "carelens"
+
+[functions.ai-service]
+verify_jwt = false
