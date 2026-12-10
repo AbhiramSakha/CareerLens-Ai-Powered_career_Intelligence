@@ -341,7 +341,7 @@ git push origin feature/your-feature-name
 Computer Science & Engineering | Full-Stack Development | AI & Machine Learning
 
 - GitHub: [@AbhiramSakha](https://github.com/AbhiramSakha)
-- LinkedIn: [Abhiram Sakha](https://linkedin.com/in/sakhaabhiram)
+- LinkedIn: [Abhiram Sakha](https://www.linkedin.com/in/sakha-abhiram-60b138289/)
 - Portfolio: [Personal Portfolio](https://portfoliosakhabhiram.netlify.app)
 
 ---
